@@ -1,1 +1,0 @@
-# -IoT_K17_AI-DrivenSmartHome_Nhom10
